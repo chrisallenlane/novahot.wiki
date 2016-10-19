@@ -1,8 +1,3 @@
-Welcome to the novahot wiki!
-
-The Client/Trojan API
-=====================
-
 ### Overview ###
 The `novahot` client communicates with the trojan by `POST`-ing JSON to the
 URI at which the trojan resides. The trojan returns a JSON response.
